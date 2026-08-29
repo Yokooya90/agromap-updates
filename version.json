@@ -2,5 +2,5 @@
   "versionName": "1.0.1",
   "versionCode": 101,
   "apkUrl": "https://raw.githubusercontent.com/Yokooya90/agromap-updates/main/AgroMap-release.apk",
-  "changelog": "Dodano mechanizm aktualizacji aplikacji z GitHuba."
+  "changelog": "Dodano tryb Praca: prowadzenie GPS po polu, strzalka kierunku jazdy, zaznaczanie przejechanego pasa oraz ostrzejsze filtrowanie dokladnosci GPS."
 }
