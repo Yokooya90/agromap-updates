@@ -1,6 +1,6 @@
 {
   "versionName": "1.0.1",
   "versionCode": 101,
-  "apkUrl": "https://github.com/Yokooya90/agromap-updates/releases/download/v1.0.1/AgroMap-release.apk",
+  "apkUrl": "https://raw.githubusercontent.com/Yokooya90/agromap-updates/main/AgroMap-release.apk",
   "changelog": "Dodano mechanizm aktualizacji aplikacji z GitHuba."
 }
