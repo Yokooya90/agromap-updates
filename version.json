@@ -1,6 +1,6 @@
 {
-  "versionName": "1.0.2",
-  "versionCode": 102,
+  "versionName": "1.0.3",
+  "versionCode": 103,
   "apkUrl": "https://raw.githubusercontent.com/Yokooya90/agromap-updates/main/AgroMap-release.apk",
-  "changelog": "Uporzadkowano ekran mapy w zakladki Pole, Pomiary, Praca i Mapa, poprawiono dostep do zapisu nowego pola oraz zwiekszono miejsce dla mapy."
+  "changelog": "Poprawiono zapis przejazdow dla waskich maszyn: dodano filtr bocznego plywania GPS, czestsze odczyty, ostrzezenie o zbyt slabym sygnale oraz delikatna korekte szerokosci rysowanego pasa."
 }
