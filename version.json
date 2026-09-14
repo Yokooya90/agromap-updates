@@ -1,6 +1,6 @@
 {
-  "versionName": "1.0.3",
-  "versionCode": 103,
+  "versionName": "1.0.4",
+  "versionCode": 104,
   "apkUrl": "https://raw.githubusercontent.com/Yokooya90/agromap-updates/main/AgroMap-release.apk",
-  "changelog": "Poprawiono zapis przejazdow dla waskich maszyn: dodano filtr bocznego plywania GPS, czestsze odczyty, ostrzezenie o zbyt slabym sygnale oraz delikatna korekte szerokosci rysowanego pasa."
+  "changelog": "Dodano kopie zapasowe, sesje pracy, mapy offline MBTiles oraz obsluge zewnetrznych odbiornikow GNSS Bluetooth NMEA z GPS, DGPS i RTK. Poprawiono stabilnosc zapisu przejazdow i walidacje danych."
 }
